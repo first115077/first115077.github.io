@@ -1,8 +1,17 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.first115077.xdlearn",
-        "sha256_cert_fingerprints": ["36:8B:5F:A9:DF:F2:1B:76:2E:EB:86:7D:E3:03:B8:D7:07:10:26:70:54:97:95:84:34:3C:92:DF:D2:5F:F0:EA"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.first115077.xdlearn",
+      "sha256_cert_fingerprints": [
+        "36:8B:5F:A9:DF:F2:1B:76:2E:EB:86:7D:E3:03:B8:D7:07:10:26:70:54:97:95:84:34:3C:92:DF:D2:5F:F0:EA",
+        "38:21:A1:6F:AE:11:D3:B9:C0:8A:D2:64:EB:3A:25:31:40:E4:F4:85:61:3F:6C:84:24:EC:12:20:AF:9C:FC:C3",
+        "33:85:B5:F0:7B:2C:6B:5D:D4:07:8E:A2:C3:8D:28:63:68:53:17:19:56:61:3E:E0:E9:4E:10:95:EE:CC:C1:A8",
+        "D1:52:20:3A:66:E3:8F:FA:CA:A8:F7:14:F5:45:67:09:11:D8:2C:DA:D4:E4:14:E8:73:DC:17:BB:71:5E:08:AE"
+      ]
+    }
+  }
+]
