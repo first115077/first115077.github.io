@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.first115077.xdlearn",
+        "sha256_cert_fingerprints": ["36:8B:5F:A9:DF:F2:1B:76:2E:EB:86:7D:E3:03:B8:D7:07:10:26:70:54:97:95:84:34:3C:92:DF:D2:5F:F0:EA"]
+      }
+    }]
